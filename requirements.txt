@@ -1,0 +1,9 @@
+# Libraries imported by the supplied reference scripts and notebooks.
+# This is a dependency list, not a lockfile for the original research environment.
+numpy
+scipy
+networkx
+matplotlib
+pandas
+jupyterlab
+ipykernel

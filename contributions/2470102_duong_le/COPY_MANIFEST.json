@@ -1,0 +1,130 @@
+{
+  "source_folder": "Student_Graph_Signal_Assignment_MSSV_MODULO",
+  "contributor": {
+    "name": "Dương Lễ",
+    "mssv": "2470102",
+    "source": "REFERENCE_RUN_2470102_DO_NOT_SUBMIT.ipynb, cell VI"
+  },
+  "files": [
+    {
+      "source": "README_for_Students.md",
+      "destination": "notebooks/README_for_Students.md",
+      "source_sha256": "b3683f8cbf24be284f956dc640e53a1c668f9494cd3eebb99c1bfeac52c906b6",
+      "adaptation": null,
+      "destination_sha256": "b3683f8cbf24be284f956dc640e53a1c668f9494cd3eebb99c1bfeac52c906b6"
+    },
+    {
+      "source": "public_cases.json",
+      "destination": "notebooks/public_cases.json",
+      "source_sha256": "581382a11aad6e6ba4ebed6e45086ae790e6c1c06091ccaa22f6621b2c4316a3",
+      "adaptation": null,
+      "destination_sha256": "581382a11aad6e6ba4ebed6e45086ae790e6c1c06091ccaa22f6621b2c4316a3"
+    },
+    {
+      "source": "Student_Graph_Signal_Assignment_MSSV_MODULO.ipynb",
+      "destination": "notebooks/Student_Graph_Signal_Assignment_MSSV_MODULO.ipynb",
+      "source_sha256": "044aec125ab48220c9fbd6262240973435418f6255343695285a543a154f4d8f",
+      "adaptation": null,
+      "destination_sha256": "044aec125ab48220c9fbd6262240973435418f6255343695285a543a154f4d8f"
+    },
+    {
+      "source": "REFERENCE_RUN_2470102_DO_NOT_SUBMIT.ipynb",
+      "destination": "notebooks/REFERENCE_RUN_2470102_DO_NOT_SUBMIT.ipynb",
+      "source_sha256": "f06e128ca11c79cbc6f83c941d9fc961ec1c8c112a18f3c47655ed9b393992dc",
+      "adaptation": null,
+      "destination_sha256": "f06e128ca11c79cbc6f83c941d9fc961ec1c8c112a18f3c47655ed9b393992dc"
+    },
+    {
+      "source": "CO5098_MASTER_MUC_1_4_V2.7_THAM_KHAO.docx",
+      "destination": "reports/CO5098_MASTER_MUC_1_4_V2.7_THAM_KHAO.docx",
+      "source_sha256": "057d450cb36fd285e7120996897460b7c8f74b736bbf8d830dd293e51f2be5db",
+      "adaptation": null,
+      "destination_sha256": "057d450cb36fd285e7120996897460b7c8f74b736bbf8d830dd293e51f2be5db"
+    },
+    {
+      "source": "CO5098_MASTER_MUC_1_4_19_SLIDE_V2.7.pptx",
+      "destination": "slides/CO5098_MASTER_MUC_1_4_19_SLIDE_V2.7.pptx",
+      "source_sha256": "0c8631e460cf05e5f89c0a2871907c297f274a872abffea05b57ae8a8e97c182",
+      "adaptation": null,
+      "destination_sha256": "0c8631e460cf05e5f89c0a2871907c297f274a872abffea05b57ae8a8e97c182"
+    },
+    {
+      "source": "SOURCE_LOADER.py",
+      "destination": "src/SOURCE_LOADER.py",
+      "source_sha256": "fe1552d9951436c9e380f08b5d2d1b1d5f377dea880c3ce26cab14738d270751",
+      "adaptation": null,
+      "destination_sha256": "fe1552d9951436c9e380f08b5d2d1b1d5f377dea880c3ce26cab14738d270751"
+    },
+    {
+      "source": "solver_reference.py",
+      "destination": "src/solver_reference.py",
+      "source_sha256": "2c4172d343779f948c64257669c8a20ba2cb0ba13c5f43fc6478e14de6397605",
+      "adaptation": null,
+      "destination_sha256": "2c4172d343779f948c64257669c8a20ba2cb0ba13c5f43fc6478e14de6397605"
+    },
+    {
+      "source": "run_reference.py",
+      "destination": "scripts/run_reference.py",
+      "source_sha256": "ed7d0c8e1fe08043ea780529c73fca4500ed0e789468786666ee4d25450df98a",
+      "adaptation": "Only import/input/output paths adapted for src/, notebooks/, results/, and figures/; optimization code and assertions unchanged.",
+      "destination_sha256": "77de74138f6cdb8750824243d2bfd3b4d0a0ac9d46ecdf850aa145480d8a5f5e"
+    },
+    {
+      "source": "REFERENCE_RESULTS.json",
+      "destination": "results/REFERENCE_RESULTS.json",
+      "source_sha256": "8bb8a816136f0f18de3227f27211d3c912642a2e81a1ca264190b5ababa95b86",
+      "adaptation": null,
+      "destination_sha256": "8bb8a816136f0f18de3227f27211d3c912642a2e81a1ca264190b5ababa95b86"
+    },
+    {
+      "source": "REFERENCE_PREDICTIONS_NOT_SUBMISSION.csv",
+      "destination": "results/REFERENCE_PREDICTIONS_NOT_SUBMISSION.csv",
+      "source_sha256": "108de0f924546a9c6ab034f961798a896df7df9a477d9dd0b7c19292531fd1d3",
+      "adaptation": null,
+      "destination_sha256": "108de0f924546a9c6ab034f961798a896df7df9a477d9dd0b7c19292531fd1d3"
+    },
+    {
+      "source": "TRAIN_GRID.csv",
+      "destination": "results/TRAIN_GRID.csv",
+      "source_sha256": "cf184f1866af6f069f93737205609522253f2e5576a1cf4129d4d25ec537acbb",
+      "adaptation": null,
+      "destination_sha256": "cf184f1866af6f069f93737205609522253f2e5576a1cf4129d4d25ec537acbb"
+    },
+    {
+      "source": "TEST_RESULTS.csv",
+      "destination": "results/TEST_RESULTS.csv",
+      "source_sha256": "f320139b67ea16e350a24857c2e8388c8f9c4b08eb063028cd33cdfa4fa3d587",
+      "adaptation": null,
+      "destination_sha256": "f320139b67ea16e350a24857c2e8388c8f9c4b08eb063028cd33cdfa4fa3d587"
+    },
+    {
+      "source": "HINH_V27/08_case_network.png",
+      "destination": "figures/08_case_network.png",
+      "source_sha256": "c9efd2820da062b75bad80298abe01288e3a5c02c28c614ab6bd5abf2713c797",
+      "adaptation": null,
+      "destination_sha256": "c9efd2820da062b75bad80298abe01288e3a5c02c28c614ab6bd5abf2713c797"
+    },
+    {
+      "source": "HINH_V27/09_signals.png",
+      "destination": "figures/09_signals.png",
+      "source_sha256": "9723a1bb1e5866be8ecde8907a1d9f3284b25aedca9bf25cbb74b0be147637ae",
+      "adaptation": null,
+      "destination_sha256": "9723a1bb1e5866be8ecde8907a1d9f3284b25aedca9bf25cbb74b0be147637ae"
+    },
+    {
+      "source": "HINH_V27/10_convergence.png",
+      "destination": "figures/10_convergence.png",
+      "source_sha256": "18367e2e61dded339556461689ea98672f65e4cf26d946244c5a797d524d1cb2",
+      "adaptation": null,
+      "destination_sha256": "18367e2e61dded339556461689ea98672f65e4cf26d946244c5a797d524d1cb2"
+    },
+    {
+      "source": "HINH_V27/11_train_heatmap.png",
+      "destination": "figures/11_train_heatmap.png",
+      "source_sha256": "dfc48ca340b4b8583ebb73e45bd23139dc5d163ef18aeaf6b65c095613edaedc",
+      "adaptation": null,
+      "destination_sha256": "dfc48ca340b4b8583ebb73e45bd23139dc5d163ef18aeaf6b65c095613edaedc"
+    }
+  ],
+  "verification": "SHA-256 covers all 17 provided source files. Reading copies and extracted notebook attachments are additional derived files."
+}
