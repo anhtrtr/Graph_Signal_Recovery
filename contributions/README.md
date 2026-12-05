@@ -3,6 +3,7 @@
 | Thành viên | Phần đã thực hiện | Tài liệu bổ sung | Bài làm |
 |---|---|---|---|
 | Dương Lễ — 2470102 | Phần 1: giả thiết; phần 2: hàm mục tiêu và đề xuất M1–M4 | Phần 3–4, mã và kết quả tham khảo | [2470102_duong_le](2470102_duong_le/README.md) |
+| Trần Anh Khoa — 2670309 | Phần 3: phương pháp tối ưu; phần 4: thực nghiệm (đang thực hiện) | — | [2670309_tran_anh_khoa](2670309_tran_anh_khoa/README.md) |
 
 Thêm thư mục `<mssv>_<ten_khong_dau>/` cho mỗi thành viên. Chỉ tạo thư mục khi có người và bài làm thực tế; không điền MSSV mẫu vào danh sách nhóm chính thức.
 

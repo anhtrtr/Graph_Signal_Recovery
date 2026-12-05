@@ -6,8 +6,8 @@ Bốn phần dưới đây tương ứng bốn mục trình bày phương pháp 
 |---|---|---|---|
 | 1. Giả thiết | Dữ kiện đề, tín hiệu, nhiễu, outlier, quan hệ giữa các đỉnh và giới hạn giả thiết | Dương Lễ (2470102) đã thực hiện; chờ nhóm xem xét | [reports/01_assumptions](../reports/01_assumptions/README.md) |
 | 2. Hàm mục tiêu | Ký hiệu, biến, công thức loss, ý nghĩa thành phần và lý do lựa chọn | Dương Lễ đã thực hiện và đề xuất M1–M4; chưa chốt mô hình nhóm | [reports/02_models](../reports/02_models/README.md) |
-| 3. Phương pháp tối ưu | Thuật toán, chọn tham số, tiêu chí dừng, kiểm tra hội tụ/tính hợp lý | Chưa phân công trong dữ liệu hiện có; có phương án tham khảo từ Dương Lễ | [reports/03_optimization](../reports/03_optimization/README.md) |
-| 4. Thực nghiệm | So sánh, trực quan hóa nghiệm, kết quả kiểm tra và giới hạn mô hình | Chưa phân công trong dữ liệu hiện có; có kết quả tham khảo từ Dương Lễ | [reports/04_experiments](../reports/04_experiments/README.md) |
+| 3. Phương pháp tối ưu | Thuật toán, chọn tham số, tiêu chí dừng, kiểm tra hội tụ/tính hợp lý | Trần Anh Khoa (2670309) đang thực hiện; có phương án tham khảo từ Dương Lễ | [reports/03_optimization](../reports/03_optimization/README.md) |
+| 4. Thực nghiệm | So sánh, trực quan hóa nghiệm, kết quả kiểm tra và giới hạn mô hình | Trần Anh Khoa (2670309) đang thực hiện; có kết quả tham khảo từ Dương Lễ | [reports/04_experiments](../reports/04_experiments/README.md) |
 
 ## Đề xuất mô hình hiện có
 
