@@ -11,7 +11,11 @@ Khi nhập project, hai file JSON bằng nhau sau khi phân tích: cùng phiên 
 
 Hai notebook đóng góp được sao chép nguyên vẹn, kể cả output và hình nhúng. `public_cases.json` được đặt cạnh chúng để giữ đường dẫn gốc. Ba file trong `assignment/` chỉ được chuyển vị trí, không chỉnh nội dung.
 
-## Phạm vi bài đã làm
+## Tích hợp phần 1–2
+
+Minh Điềm (2670269) bổ sung phân tích case 20260003 và biến thể M1 đồng đều. Báo cáo chung giữ M1 có trọng số làm mốc để phần 3 dùng đúng solver và các kết quả tham khảo hiện có. [Đóng góp của Minh Điềm](../contributions/2670269_minh_diem/README.md) · [Công thức bàn giao](../reports/02_models/report.md)
+
+## Phạm vi bản nhập ban đầu
 
 Tên và MSSV lấy từ notebook tham khảo: **Dương Lễ — 2470102**. Người dùng xác nhận đã làm phần 1–2 và đề xuất mô hình. Tài liệu V2.7 cũng có phần 3–4 nhưng ghi rõ là phương án tham khảo. Vì vậy chưa ghi nhận phần 3–4 là bài hoàn thành chính thức của thành viên phụ trách phần đó.
 

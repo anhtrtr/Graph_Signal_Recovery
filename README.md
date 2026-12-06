@@ -4,11 +4,11 @@ Project nhóm về khôi phục tín hiệu trên đồ thị cảm biến có n
 
 ## Đọc bài làm hiện có
 
-**Dương Lễ — MSSV 2470102 đã thực hiện phần 1–2 và đề xuất các mô hình đối chứng.** Phần 3–4, solver và kết quả chạy kèm theo là phương án tham khảo để bàn giao. Nhóm chưa chốt danh sách MSSV, đại diện, mô hình hay tham số cuối cùng.
+Dương Lễ (2470102) xây dựng giả thiết và M1–M4. Minh Điềm (2670269) bổ sung phân tích số đo, rà soát căn cứ chọn loss và đề xuất M1 đồng đều để so sánh với M1 có trọng số. Các báo cáo dùng case tham khảo 20260003. Đại diện nhóm, case chính thức và tham số dùng để nộp còn chờ xác nhận.
 
-- [Phần 1: Giả thiết về tín hiệu, nhiễu và đồ thị](contributions/2470102_duong_le/reports/01_assumptions.md).
-- [Phần 2: Hàm mục tiêu và căn cứ lựa chọn M1–M4](contributions/2470102_duong_le/reports/02_models.md).
-- [Toàn bộ đóng góp: notebook, Word, slide, mã nguồn và kết quả](contributions/2470102_duong_le/README.md).
+- [Phần 1 · Dữ liệu và giả thiết](reports/01_assumptions/report.md)
+- [Phần 2 · Hàm mục tiêu và đối chứng](reports/02_models/report.md)
+- [Đóng góp của Dương Lễ](contributions/2470102_duong_le/README.md) · [Đóng góp của Minh Điềm](contributions/2670269_minh_diem/README.md)
 - [Phân chia công việc theo yêu cầu bài tập](docs/WORK_PLAN.md).
 
 ## Cấu trúc repository
@@ -17,6 +17,7 @@ Project nhóm về khôi phục tín hiệu trên đồ thị cảm biến có n
 Graph_Signal_Recovery/
 ├── assignment/                   # Notebook, dữ liệu và hướng dẫn gốc của repo nhóm
 ├── contributions/                # Đóng góp theo từng thành viên
+│   ├── 2670269_minh_diem/        # Căn cứ quan sát và biến thể M1 đối chứng
 │   └── 2470102_duong_le/
 │       ├── notebooks/            # Hai notebook + dữ liệu phiên bản MSSV_MODULO
 │       ├── reports/              # Word gốc và bản Markdown để đọc trên GitHub
@@ -36,7 +37,7 @@ Graph_Signal_Recovery/
 └── README.md
 ```
 
-Các thư mục làm việc chung hiện có README mô tả đầu vào và đầu ra cần bổ sung; chúng chưa phải các phần đã hoàn thành. Mỗi thành viên thêm bài trong `contributions/<mssv>_<ten_khong_dau>/`, rồi tích hợp phần đã thống nhất vào khu vực chung. Xem [quy trình đóng góp](docs/CONTRIBUTING.md).
+Phần 1–2 đã có báo cáo tổng hợp cho case tham khảo. Mỗi thành viên thêm bài trong `contributions/<mssv>_<ten_khong_dau>/`, rồi tích hợp phần đã thống nhất vào khu vực chung. Xem [quy trình đóng góp](docs/CONTRIBUTING.md).
 
 ## Chạy phần tham khảo của Dương Lễ
 
