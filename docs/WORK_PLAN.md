@@ -2,10 +2,10 @@
 
 Bốn phần dưới đây tương ứng bốn mục trình bày phương pháp trong **Mục VI** của notebook đề bài. Đây là cơ sở tổ chức bài làm của nhóm; không nhầm phần 1–4 này với các mục La Mã I–VIII của notebook.
 
-| Phần | Yêu cầu cần trình bày | Trạng thái khi nhập project | Nơi tích hợp |
+| Phần | Yêu cầu cần trình bày | Trạng thái tích hợp | Nơi tích hợp |
 |---|---|---|---|
-| 1. Giả thiết | Dữ kiện đề, tín hiệu, nhiễu, outlier, quan hệ giữa các đỉnh và giới hạn giả thiết | Dương Lễ (2470102) đã thực hiện; chờ nhóm xem xét | [reports/01_assumptions](../reports/01_assumptions/README.md) |
-| 2. Hàm mục tiêu | Ký hiệu, biến, công thức loss, ý nghĩa thành phần và lý do lựa chọn | Dương Lễ đã thực hiện và đề xuất M1–M4; chưa chốt mô hình nhóm | [reports/02_models](../reports/02_models/README.md) |
+| 1. Giả thiết | Dữ kiện đề, tín hiệu, nhiễu, outlier, quan hệ giữa các đỉnh và giới hạn giả thiết | Dương Lễ đề xuất H1–H4, Minh Điềm (2670269) kiểm tra trên dữ liệu quan sát | [reports/01_assumptions](../reports/01_assumptions/report.md) |
+| 2. Hàm mục tiêu | Ký hiệu, biến, công thức loss, ý nghĩa thành phần và lý do lựa chọn | Dương Lễ đề xuất M1–M4, Minh Điềm bổ sung M1 đồng đều để so sánh | [reports/02_models](../reports/02_models/report.md) |
 | 3. Phương pháp tối ưu | Thuật toán, chọn tham số, tiêu chí dừng, kiểm tra hội tụ/tính hợp lý | Trần Anh Khoa (2670309) đang thực hiện; có phương án tham khảo từ Dương Lễ | [reports/03_optimization](../reports/03_optimization/README.md) |
 | 4. Thực nghiệm | So sánh, trực quan hóa nghiệm, kết quả kiểm tra và giới hạn mô hình | Trần Anh Khoa (2670309) đang thực hiện; có kết quả tham khảo từ Dương Lễ | [reports/04_experiments](../reports/04_experiments/README.md) |
 
@@ -14,11 +14,12 @@ Bốn phần dưới đây tương ứng bốn mục trình bày phương pháp 
 | Mã | Fidelity | Regularization | Vai trò đề xuất | Cách giải tham khảo |
 |---|---|---|---|---|
 | M1 | L2 | Laplacian | Baseline toán học | Giải hệ tuyến tính, đối chứng GD |
+| M1 đồng đều | L2 | Laplacian với hệ số cạnh bằng 1 | Đối chứng riêng cho trọng số | Giải hệ với L₀ |
 | M2 | L1 | Laplacian | Đối chứng kháng outlier | ADMM |
-| M3 | Huber | Laplacian | Ứng viên ưu tiên thảo luận | Gradient descent |
+| M3 | Huber | Laplacian | Đối chứng khi muốn giới hạn ảnh hưởng của sai lệch lớn | Gradient descent |
 | M4 | L2 | Graph TV | Đối chứng về biên tín hiệu | ADMM |
 
-Công thức và giới hạn nằm trong [phần 2 của Dương Lễ](../contributions/2470102_duong_le/reports/02_models.md). Đây là phương án do thành viên đề xuất; đề bài không quy định loss hay lambda.
+Công thức và căn cứ tích hợp nằm trong [phần 2](../reports/02_models/report.md). Đề bài để nhóm chọn loss và tham số.
 
 ## Các việc tích hợp còn lại
 
